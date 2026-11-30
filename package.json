@@ -1,0 +1,6 @@
+{
+  "name": "muraja3",
+  "private": true,
+  "scripts": { "test": "node tests/phase1.test.js && node tests/phase2.test.js && node tests/phase3.test.js && node tests/phase5.test.js" },
+  "devDependencies": { "fake-indexeddb": "^6.0.0", "jsdom": "^25.0.0" }
+}

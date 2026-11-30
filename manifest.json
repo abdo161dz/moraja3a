@@ -1,0 +1,26 @@
+{
+  "name": "نظام مراجعة القرآن",
+  "short_name": "مراجعة القرآن",
+  "description": "نظام متكامل لمراجعة محفوظ القرآن الكريم وتتبع الورد اليومي والمتشابهات والخريطة.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#171A18",
+  "theme_color": "#171A18",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
